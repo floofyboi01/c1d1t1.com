@@ -1,6 +1,7 @@
 """Download c1d1t1.com from the Wayback Machine as of a given time.
 pip install curl_cffi beautifulsoup4
 Safe to stop and rerun: files already downloaded are skipped.
+Yeah, its horrid to attempt, and even when you do, most of it is borked. look at e-cuerpos lol
 """
 import hashlib
 import os
